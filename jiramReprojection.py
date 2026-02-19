@@ -346,7 +346,7 @@ else:
 		lon = 360.0 - lon
 	lat = lat * spiceypy.dpr()
 	res = alt * 0.237767
-	if orbit == 41 or orbit == 43 or orbit == 47 or orbit == 70:
+	if orbit == 41 or orbit == 43 or orbit == 47 or orbit >= 70:
 		magnify = 5
 	elif orbit == 49 or orbit == 51 or orbit == 53 or orbit == 55 or orbit >= 60:
 		magnify = 2
