@@ -17,7 +17,7 @@ gm_pck = '/Users/perry/Dropbox/Io/Juno/kernels/pck/gm_de440.tpc'
 sclkid = -61
 scname = 'JUNO'
 target = 'IO'
-tarfrm = 'IAU_IO'
+tarfrm = 'IAU_' + target
 abcorr = 'LT+S'
 tdbfmt = 'YYYY MON DD HR:MN:SC.### TDB ::TDB'
 xlsxmt = 'MM/DD/YYYY HR:MN:SC.###'
@@ -154,9 +154,9 @@ for pjtime in pjtimes:
 			sep = sep - 90
 		
 		# calculating Jupiter System III position
-		[jpoint, trgepc, srfvec2] = spiceypy.subpnt( method, "599", catim[0], "JUNO_MAG_VIP4", abcorr, "501" )
+		[jpoint, trgepc, srfvec2] = spiceypy.subpnt( method, "599", catim[0], "JUNO_MAG_VIP4", abcorr, target )
 		[radius, jlon, jlat] = spiceypy.reclat( jpoint )
-		[jpoint, trgepc, srfvec2] = spiceypy.subpnt( method, "599", catim[0], "IAU_JUPITER", abcorr, "501" )
+		[jpoint, trgepc, srfvec2] = spiceypy.subpnt( method, "599", catim[0], "IAU_JUPITER", abcorr, target )
 		[radius, jlon, jlat2] = spiceypy.reclat( jpoint )
 		
 		jlon = jlon * spiceypy.dpr()
