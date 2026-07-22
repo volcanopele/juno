@@ -29,7 +29,7 @@ stepsz = 1.0
 step = 4800
 backgd = "Io_GalileoSSI-Voyager_Global_Mosaic_2km_180W.jpg"
 backgd = "New_Io_photomosaic_2km_grey.jpg"
-backgd = "/Users/perry/Dropbox/Io/Juno/publications/Paper5_Menagerie2/map/PJ76_coverage_map.jpg"
+backgd = "/Users/perry/Dropbox/Io/Juno/publications/Paper5_Menagerie2/map/PJ66_coverage_map.jpg"
 
 file = '/Users/perry/Dropbox/Io/Juno/max_brightness.csv'
 
