@@ -29,7 +29,7 @@ stepsz = 1.0
 step = 4800
 backgd = "Io_GalileoSSI-Voyager_Global_Mosaic_2km_180W.jpg"
 backgd = "New_Io_photomosaic_2km_grey.jpg"
-backgd = "/Users/perry/Dropbox/Io/Juno/publications/Paper5_Menagerie2/map/PJ66_coverage_map.jpg"
+# backgd = "/Users/perry/Dropbox/Io/Juno/publications/Paper5_Menagerie2/map/PJ66_coverage_map.jpg"
 
 file = '/Users/perry/Dropbox/Io/Juno/max_brightness.csv'
 
@@ -67,8 +67,8 @@ plt.scatter(longitude, latitude, c = value, s = 200, cmap = cmap, edgecolor='bla
 ax.set_xlabel('Longitude (°W)', fontsize=40)
 ax.set_ylabel('Latitude (°N)', fontsize=40)
 # ax.set_title('Io Hotspots seen by Juno - ' + perijove, fontsize=20, pad=10)
-ax.set_title(perijove, fontsize=50, pad=10)
-# ax.set_title('Io Hotspots seen by Juno - ' + '2017 – 2024 (Maximum Unsaturated Brightness)', fontsize=30, pad=20)
+# ax.set_title(perijove, fontsize=50, pad=10)
+ax.set_title('Io Hotspots seen by Juno - ' + '2017 – 2025 (Average Unsaturated Brightness)', fontsize=30, pad=20)
 ax.set_yticks([-60, -30, 0, 30, 60], minor = False)
 ax.set_yticks([-90, -75, -45, -15, 15, 45, 75, 90], minor = True)
 ax.set_xticks([0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330, 360], minor = False)
