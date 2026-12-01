@@ -161,6 +161,7 @@ spiceypy.furnsh( metakr )
 root = "/Users/perry/Dropbox/Io/Juno/publications/Paper5_Menagerie2/revisions"
 inputFile = root + "/hs_input.csv"
 inputFile = root + "/hs_input_v2.csv"
+inputFile = root + "/pv150.csv"
 outputFile = root + "/hs_output.csv"
 outputFile = open( outputFile, 'w' )
 if len(inputFile) == 0:
